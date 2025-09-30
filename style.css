@@ -1,0 +1,83 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #000000, #0d0d0d, #1a0033, #330033, #6600ff);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    color: #ffffff;
+}
+
+#header{
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #b62e2e, #0d0d0d, #1f013c, #330033, #6600ff);
+    height: 100px;
+    margin: 10px 40px 40px ;
+    border-radius: 20px;
+    
+}
+
+#about{
+    text-align: center;
+    padding: 20px;
+    margin: 10px 100px;
+    border-radius:10px;
+    background: linear-gradient(135deg, #b62e99, #0d0d0d, #1f013c, #330033, #6600ff);
+}
+
+#edu{
+    text-align: center;
+    padding: 20px;
+    margin: 15px 100px;
+    border-radius:10px;
+    background: linear-gradient(135deg, #472eb6, #0d0d0d, #1f013c, #330033, #6600ff);
+}
+
+#skill{
+    text-align: center;
+    padding: 20px;
+    margin: 15px 100px;
+    border-radius:10px;
+    background: linear-gradient(135deg, #b6332e, #0d0d0d, #1f013c, #330033, #6600ff);
+}
+
+#pro{
+    text-align: center;
+    padding: 20px;
+    margin: 15px 100px;
+    border-radius:10px;
+    background: linear-gradient(135deg, #ab2eb6, #0d0d0d, #1f013c, #330033, #6600ff);
+}
+
+#Contact{
+    text-align: center;
+    padding: 20px;
+    margin: 15px 100px;
+    border-radius:10px;
+    background: linear-gradient(135deg, #472eb6, #0d0d0d, #1f013c, #330033, #6600ff);
+}
+
+#footer{
+    text-align: center;
+    background-color: #000000;
+    padding-top: 40px;
+    margin-top: 10px;
+    height: 100px;
+}
+
+
+
+
+
